@@ -38,6 +38,16 @@
 
 
 ### 시연 영상
+> Full 영상 URL : [🔗](https://drive.google.com/file/d/1ujBklZT3vpyhXjzavk7t8rQ2YvWtXVw8/view?usp=sharing)
+
+
+#### (1) 공정 엔지니어의 `수율 일탈 발생 ~ RCA 분석 완료`까지의 플로우
+
+https://github.com/user-attachments/assets/00f2bbba-602a-45a1-8b49-fe073b3a02f5
+
+#### (2) 품질 담당자의 `RCA 승인 ~ CAPA 계획 후 유효성 평가`까지의 플로우
+
+https://github.com/user-attachments/assets/49ebc662-085a-4260-9720-1857d3b00a32
 
 
 ### 👥 팀원 소개
