@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/00f2bbba-602a-45a1-8b49-fe073b3a02f5
 https://github.com/user-attachments/assets/49ebc662-085a-4260-9720-1857d3b00a32
 
 
-### 👥 팀원 소개
+### 역할
 
 <table width="100%">
   <tr>
