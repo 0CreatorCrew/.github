@@ -97,10 +97,10 @@ https://github.com/user-attachments/assets/49ebc662-085a-4260-9720-1857d3b00a32
       CAPA Agent 개발
     </td>
     <td align="center" valign="top">
-      UI/UX 설계<br>
-      EKS 인프라 구축<br>
-      CI/CD 파이프라인<br>
-      RCA 플로우 구현
+      서비스 기획 및 설계<br>
+      UI/UX 설계 및 아키텍처 설계<br>
+      프론트엔드 개발 전반 및 성능 최적화<br>
+      쿠버네티스(EKS) 인프라 및 CI/CD 무중단 배포
     </td>
     <td align="center" valign="top">
       담당자별 화면<br>
